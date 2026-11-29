@@ -1,7 +1,7 @@
 # Option Obelisk v2 — Plan of Action
 
 Drafted 2026-11-14 from a full repo audit at v1.10.6 (commit b21663d).
-Owner: Usmaan Aslam.
+Owner and lead developer: Usmaan Aslam (implementation AI-assisted with Claude Code).
 
 ## 0. Where this plan is going
 

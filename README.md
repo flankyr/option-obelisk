@@ -4,7 +4,7 @@
 
 **Options analysis for the desktop. Every number comes from a deterministic pricing engine.**
 
-[![CI](https://github.com/flankyr/options-detective/actions/workflows/ci.yml/badge.svg)](https://github.com/flankyr/options-detective/actions/workflows/ci.yml)
+[![CI](https://github.com/flankyr/option-obelisk/actions/workflows/ci.yml/badge.svg)](https://github.com/flankyr/option-obelisk/actions/workflows/ci.yml)
 ![Platform](https://img.shields.io/badge/platform-Windows-blue)
 ![Stack](https://img.shields.io/badge/stack-Electron%20%7C%20React%20%7C%20Node%20%7C%20Python-6b46c1)
 
@@ -110,11 +110,21 @@ v2 rebuilds the edge model on top of the existing pricing core. The full plan is
 - [x] Backtesting simulator and Research tab
 - [ ] Code signing, auto-update, public release
 
+## Credits
+
+Designed, developed and maintained by **[Usmaan Aslam](https://github.com/flankyr)**:
+product direction, architecture, trading methodology, review and release.
+
+Built with AI assistance. Much of the implementation was written with
+[Claude Code](https://claude.com/claude-code) working on feature branches.
+Every change went through review, the test suites and CI before merging.
+
+## License
+
+[MIT](LICENSE) © 2026 Usmaan Aslam
+
 ## Disclaimer
 
 Option Obelisk is an analysis tool, not financial advice. Options trading involves
 substantial risk of loss. Verify every trade with your broker before placing it.
 
----
-
-Built by [Usmaan Aslam](https://github.com/flankyr).
