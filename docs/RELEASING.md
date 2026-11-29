@@ -15,8 +15,8 @@ $env:VITE_DEV_SERVER_URL = "http://localhost:5173"; npm start
 ```
 
 Isolated second instance (different ports, separate data dir) for comparing
-builds side by side: `.claude/launch.json` defines `backend-alt` (3002) and
-`frontend-alt` (5174, `--mode isolated` reads `frontend/.env.isolated`).
+builds side by side: run the backend with `OD_BACKEND_PORT=3002` and the
+frontend with `npx vite --mode isolated --port 5174` (reads `frontend/.env.isolated`).
 
 ## Tests
 
@@ -40,7 +40,7 @@ cd backend/math; .venv\Scripts\ruff.exe check .; .venv\Scripts\black.exe .
 ## Release
 
 ```powershell
-cd C:\Users\usmaa\Documents\Usmaan\ClaudeProjects\OptionsAi
+# from the repo root
 
 # 1. bump "version" in backend/, frontend/, electron/ package.json (keep them equal)
 # 2. write docs/releases/vX.Y.Z.md
